@@ -1,3 +1,4 @@
+import type { Card } from "../../types/card";
 import { BoardCard } from "../BoardCard/BoardCard";
 import type { Card } from "../../types/card";
 import styles from "./BoardColumn.module.css";
