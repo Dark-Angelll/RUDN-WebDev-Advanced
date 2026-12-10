@@ -13,6 +13,7 @@ export function BoardColumn({ cards }:BoardColumnProps) {
           <BoardCard
           key = {card.id}
           title = {card.title}
+          isDone = {card.isDone}
           />
         ))}
       </div>
